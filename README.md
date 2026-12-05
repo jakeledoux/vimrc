@@ -7,14 +7,17 @@ filetype settings using only what ships with the editor.
 ## Install
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/jakeledoux/vimrc/main/vimrc -o ~/.vimrc
+curl -fsSL jakeledoux.com/vimrc -o ~/.vimrc
 ```
 
 or, without curl:
 
 ```sh
-wget -qO ~/.vimrc https://raw.githubusercontent.com/jakeledoux/vimrc/main/vimrc
+wget -qO ~/.vimrc jakeledoux.com/vimrc
 ```
+
+The same file is also at
+`https://raw.githubusercontent.com/jakeledoux/vimrc/main/vimrc`.
 
 To use it with Neovim on a box that has no Neovim config of its own:
 
